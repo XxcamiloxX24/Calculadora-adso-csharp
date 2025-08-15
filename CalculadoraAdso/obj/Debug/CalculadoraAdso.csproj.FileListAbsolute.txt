@@ -1,0 +1,20 @@
+C:\Users\Aprendiz SENA\Downloads\CalculadoraAdso\CalculadoraAdso\bin\Debug\CalculadoraAdso.exe.config
+C:\Users\Aprendiz SENA\Downloads\CalculadoraAdso\CalculadoraAdso\bin\Debug\CalculadoraAdso.exe
+C:\Users\Aprendiz SENA\Downloads\CalculadoraAdso\CalculadoraAdso\bin\Debug\CalculadoraAdso.pdb
+C:\Users\Aprendiz SENA\Downloads\CalculadoraAdso\CalculadoraAdso\obj\Debug\CalculadoraAdso.csproj.AssemblyReference.cache
+C:\Users\Aprendiz SENA\Downloads\CalculadoraAdso\CalculadoraAdso\obj\Debug\CalculadoraAdso.Properties.Resources.resources
+C:\Users\Aprendiz SENA\Downloads\CalculadoraAdso\CalculadoraAdso\obj\Debug\CalculadoraAdso.csproj.GenerateResource.cache
+C:\Users\Aprendiz SENA\Downloads\CalculadoraAdso\CalculadoraAdso\obj\Debug\CalculadoraAdso.csproj.CoreCompileInputs.cache
+C:\Users\Aprendiz SENA\Downloads\CalculadoraAdso\CalculadoraAdso\obj\Debug\CalculadoraAdso.exe
+C:\Users\Aprendiz SENA\Downloads\CalculadoraAdso\CalculadoraAdso\obj\Debug\CalculadoraAdso.pdb
+C:\Users\Aprendiz SENA\Downloads\CalculadoraAdso\CalculadoraAdso\obj\Debug\CalculadoraAdso.Form1.resources
+C:\Users\HP245-G8\Desktop\Sena\Portafolio\Competencia_analisis\Actividades\C#\ACTIVIDADES\CalculadoraAdso\CalculadoraAdso\obj\Debug\CalculadoraAdso.csproj.AssemblyReference.cache
+C:\Users\HP245-G8\Desktop\Sena\Portafolio\Competencia_analisis\Actividades\C#\ACTIVIDADES\CalculadoraAdso\CalculadoraAdso\obj\Debug\CalculadoraAdso.Form1.resources
+C:\Users\HP245-G8\Desktop\Sena\Portafolio\Competencia_analisis\Actividades\C#\ACTIVIDADES\CalculadoraAdso\CalculadoraAdso\obj\Debug\CalculadoraAdso.Properties.Resources.resources
+C:\Users\HP245-G8\Desktop\Sena\Portafolio\Competencia_analisis\Actividades\C#\ACTIVIDADES\CalculadoraAdso\CalculadoraAdso\obj\Debug\CalculadoraAdso.csproj.GenerateResource.cache
+C:\Users\HP245-G8\Desktop\Sena\Portafolio\Competencia_analisis\Actividades\C#\ACTIVIDADES\CalculadoraAdso\CalculadoraAdso\obj\Debug\CalculadoraAdso.csproj.CoreCompileInputs.cache
+C:\Users\HP245-G8\Desktop\Sena\Portafolio\Competencia_analisis\Actividades\C#\ACTIVIDADES\CalculadoraAdso\CalculadoraAdso\obj\Debug\CalculadoraAdso.exe
+C:\Users\HP245-G8\Desktop\Sena\Portafolio\Competencia_analisis\Actividades\C#\ACTIVIDADES\CalculadoraAdso\CalculadoraAdso\obj\Debug\CalculadoraAdso.pdb
+C:\Users\HP245-G8\Desktop\Sena\Portafolio\Competencia_analisis\Actividades\C#\ACTIVIDADES\CalculadoraAdso\CalculadoraAdso\bin\Debug\CalculadoraAdso.exe.config
+C:\Users\HP245-G8\Desktop\Sena\Portafolio\Competencia_analisis\Actividades\C#\ACTIVIDADES\CalculadoraAdso\CalculadoraAdso\bin\Debug\CalculadoraAdso.exe
+C:\Users\HP245-G8\Desktop\Sena\Portafolio\Competencia_analisis\Actividades\C#\ACTIVIDADES\CalculadoraAdso\CalculadoraAdso\bin\Debug\CalculadoraAdso.pdb
